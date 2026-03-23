@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fellowship of the Films</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="header-title-group">
+        <img src="images/logo.png" alt="Fellowship of the Films Logo" class="header-logo">
+        <div>
+          <h1>The Fellowship of the Films</h1>
+          <p class="header-sub">Formerly the Bro Cinema Club &middot; Est. October 29, 2024</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="about">Home</button>
+    <button class="tab" data-tab="members">Members</button>
+    <button class="tab" data-tab="rankings">Rankings</button>
+    <button class="tab" data-tab="chronicle">Chronicle</button>
+    <button class="tab" data-tab="scores">vs. World</button>
+  </nav>
+
+  <main>
+
+    <!-- RANKINGS TAB -->
+    <section id="rankings" class="tab-section">
+      <div class="section-header">
+        <h2>Film Rankings</h2>
+        <div class="sort-controls">
+          <label for="sort-select">Sort by</label>
+          <select id="sort-select">
+            <option value="avg-desc">Avg Rating (High to Low)</option>
+            <option value="avg-asc">Avg Rating (Low to High)</option>
+            <option value="title">Title A&ndash;Z</option>
+            <optgroup label="By Member">
+              <option value="member-Jacob Noble">Jacob&apos;s Rankings</option>
+              <option value="member-Reece Harris">Reece&apos;s Rankings</option>
+              <option value="member-Brice Harris">Brice&apos;s Rankings</option>
+              <option value="member-Duncan Lambert">Duncan&apos;s Rankings</option>
+            </optgroup>
+          </select>
+        </div>
+      </div>
+      <div id="rankings-list"></div>
+    </section>
+
+    <!-- CHRONICLE TAB -->
+    <section id="chronicle" class="tab-section">
+      <div class="section-header">
+        <h2>Screening Chronicle</h2>
+        <p class="section-desc">Every film, in the order it was watched</p>
+      </div>
+      <div id="chronicle-list"></div>
+    </section>
+
+    <!-- MEMBERS TAB -->
+    <section id="members" class="tab-section">
+      <div class="section-header">
+        <h2>Member Stats</h2>
+        <p class="section-desc">How each member rates, picks, and views the world of cinema</p>
+      </div>
+      <div id="members-grid"></div>
+    </section>
+
+    <!-- HOME TAB -->
+    <section id="about" class="tab-section active">
+
+      <!-- Hero: group photo -->
+      <div class="home-hero">
+        <img src="images/group.jpg" alt="The Fellowship of the Films" class="home-hero-img">
+        <div class="home-hero-overlay">
+          <h2 class="home-hero-title">The Fellowship of the Films</h2>
+          <p class="home-hero-sub">Formerly the Bro Cinema Club &middot; Est. October 29, 2024</p>
+        </div>
+      </div>
+
+      <!-- Stats bar -->
+      <div id="home-stats" class="home-stats"></div>
+
+      <!-- Founding declaration -->
+      <div class="about-content">
+        <div class="about-divider"></div>
+        <div class="about-text">
+          <p>On October 29th, four cinephiles &ndash; <strong>Jacob Noble</strong>, <strong>Reece Harris</strong>, <strong>Brice Harris</strong>, and <strong>Duncan Lambert</strong> &ndash; united under a shared vision to elevate the art of film appreciation through a dedicated and discerning forum. Our club was born of a deep-seated passion for cinema&rsquo;s transcendent qualities: its power to captivate, provoke thought, and invite audiences into worlds far removed from the familiar.</p>
+          <p>As founding members, we are each entrusted with the esteemed responsibility of curating a selection of films. Weekly, a single film will be chosen at random from our roster, granting each film an equal opportunity to captivate our collective. After each screening, we shall apply our insights and discernment to rate the film, fostering a repository of reviews and reflections that chronicle our journey through the annals of film history.</p>
+          <p>With the utmost dedication to both tradition and innovation, we commit to fostering an environment where discourse thrives, opinions flourish, and the cinematic arts are examined through a lens of profound respect. Together, we forge a brotherhood within the realm of film critique, strengthening the foundations of our shared knowledge and refining our tastes through mutual appreciation and rigorous analysis.</p>
+          <p class="about-closing"><em>Welcome to The Fellowship of the Films. Let us embark on this grand cinematic odyssey, celebrating the masterpieces of the past, uncovering hidden gems, and witnessing the evolution of storytelling in all its forms.</em></p>
+        </div>
+        <div class="about-divider"></div>
+        <h3 class="about-members-title">Founding Members</h3>
+        <div id="founding-grid" class="founding-grid"></div>
+      </div>
+
+    </section>
+
+    <!-- VS. WORLD TAB -->
+    <section id="scores" class="tab-section">
+      <div class="section-header">
+        <h2>vs. The World</h2>
+        <div class="sort-controls">
+          <label for="scores-sort">Sort by</label>
+          <select id="scores-sort">
+            <option value="disc-abs">Biggest Discrepancy</option>
+            <option value="disc-pos">We Loved It More</option>
+            <option value="disc-neg">World Loved It More</option>
+            <option value="film-order">Film Order</option>
+          </select>
+        </div>
+      </div>
+      <p class="section-desc" style="margin-top:-1rem;margin-bottom:1.5rem">How our ratings compare to IMDb and Letterboxd</p>
+      <div id="scores-list"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>The Fellowship of the Films &copy; 2024&ndash;2026 &middot; Est. October 29, 2024</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
